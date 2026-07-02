@@ -67,25 +67,25 @@ Use these headers on every API call unless noted.
 If you are building with .NET CLI tools then you can also use the following command:
 
 ```bash
-dotnet add package PsApimaticSDK --version 0.0.1
+dotnet add package PsApimaticSDK --version 0.0.2
 ```
 
 You can also view the package at:
-https://www.nuget.org/packages/PsApimaticSDK/0.0.1
+https://www.nuget.org/packages/PsApimaticSDK/0.0.2
 
 ## Initialize the API Client
 
-**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/client.md)
+**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/client.md)
 
 The following parameters are configurable for the API Client:
 
 | Parameter | Type | Description |
 |  --- | --- | --- |
-| Environment | [`Environment`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/README.md#environments) | The API environment. <br> **Default: `Environment.Production`** |
+| Environment | [`Environment`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/README.md#environments) | The API environment. <br> **Default: `Environment.Production`** |
 | Timeout | `TimeSpan` | Http client timeout.<br>*Default*: `TimeSpan.FromSeconds(30)` |
-| HttpClientConfiguration | [`Action<HttpClientConfiguration.Builder>`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/http-client-configuration-builder.md) | Action delegate that configures the HTTP client by using the HttpClientConfiguration.Builder for customizing API call settings.<br>*Default*: `new HttpClient()` |
-| LogBuilder | [`LogBuilder`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/log-builder.md) | Represents the logging configuration builder for API calls |
-| BearerAuthCredentials | [`BearerAuthCredentials`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/auth/oauth-2-bearer-token.md) | The Credentials Setter for OAuth 2 Bearer token |
+| HttpClientConfiguration | [`Action<HttpClientConfiguration.Builder>`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/http-client-configuration-builder.md) | Action delegate that configures the HTTP client by using the HttpClientConfiguration.Builder for customizing API call settings.<br>*Default*: `new HttpClient()` |
+| LogBuilder | [`LogBuilder`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/log-builder.md) | Represents the logging configuration builder for API calls |
+| BearerAuthCredentials | [`BearerAuthCredentials`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/auth/oauth-2-bearer-token.md) | The Credentials Setter for OAuth 2 Bearer token |
 
 The API client can be initialized as follows:
 
@@ -134,7 +134,7 @@ var client = PaysecureApiDocumentationLiveClient
     .FromConfiguration(configuration.GetSection("PaysecureApiDocumentationLive"));
 ```
 
-See the [Configuration-Based Initialization](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/configuration-based-initialization.md) section for details.
+See the [Configuration-Based Initialization](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/configuration-based-initialization.md) section for details.
 
 ## Environments
 
@@ -150,50 +150,50 @@ The SDK can be configured to use a different environment for making API calls. A
 
 This API uses the following authentication schemes.
 
-* [`bearer (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/auth/oauth-2-bearer-token.md)
+* [`bearer (OAuth 2 Bearer token)`](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/auth/oauth-2-bearer-token.md)
 
 ## List of APIs
 
-* [Pay in API](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/pay-in-api.md)
-* [Pay Out API](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/pay-out-api.md)
-* [Get Balance API](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/get-balance-api.md)
-* [Refund API](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/refund-api.md)
-* [🌎 Paypal Wallet](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/paypal-wallet.md)
-* [💳 Virtual Cards Payout](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/virtual-cards-payout.md)
-* [Trust Score](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/trust-score.md)
-* [Cashier AP Is](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/cashier-ap-is.md)
-* [Transaction Reporting](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/transaction-reporting.md)
-* [Get Balance API V2-Orchestration](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/get-balance-api-v2-orchestration.md)
-* [Global Collection](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/global-collection.md)
-* [Payout Manual Review](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/payout-manual-review.md)
-* [AP Is](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/ap-is.md)
-* [Payout](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/payout.md)
-* [Payin](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/payin.md)
-* [API](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/controllers/api.md)
+* [Payin AP Is](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/payin-ap-is.md)
+* [Payout AP Is](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/payout-ap-is.md)
+* [Get Balance API](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/get-balance-api.md)
+* [Refund API](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/refund-api.md)
+* [🌎 Paypal Wallet](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/paypal-wallet.md)
+* [💳 Virtual Cards Payout](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/virtual-cards-payout.md)
+* [Trust Score](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/trust-score.md)
+* [Cashier AP Is](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/cashier-ap-is.md)
+* [Transaction Reporting](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/transaction-reporting.md)
+* [Get Balance API V2-Orchestration](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/get-balance-api-v2-orchestration.md)
+* [Global Collection](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/global-collection.md)
+* [Payout Manual Review](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/payout-manual-review.md)
+* [AP Is](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/ap-is.md)
+* [Payout](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/payout.md)
+* [Payin](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/payin.md)
+* [API](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/controllers/api.md)
 
 ## SDK Infrastructure
 
 ### Configuration
 
-* [Configuration-Based Initialization](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/configuration-based-initialization.md)
-* [HttpClientConfiguration](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/http-client-configuration.md)
-* [HttpClientConfigurationBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/http-client-configuration-builder.md)
-* [LogBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/log-builder.md)
-* [LogRequestBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/log-request-builder.md)
-* [LogResponseBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/log-response-builder.md)
-* [ProxyConfigurationBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/proxy-configuration-builder.md)
+* [Configuration-Based Initialization](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/configuration-based-initialization.md)
+* [HttpClientConfiguration](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/http-client-configuration.md)
+* [HttpClientConfigurationBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/http-client-configuration-builder.md)
+* [LogBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/log-builder.md)
+* [LogRequestBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/log-request-builder.md)
+* [LogResponseBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/log-response-builder.md)
+* [ProxyConfigurationBuilder](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/proxy-configuration-builder.md)
 
 ### HTTP
 
-* [HttpCallback](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/http-callback.md)
-* [HttpContext](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/http-context.md)
-* [HttpRequest](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/http-request.md)
-* [HttpResponse](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/http-response.md)
-* [HttpStringResponse](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/http-string-response.md)
+* [HttpCallback](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/http-callback.md)
+* [HttpContext](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/http-context.md)
+* [HttpRequest](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/http-request.md)
+* [HttpResponse](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/http-response.md)
+* [HttpStringResponse](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/http-string-response.md)
 
 ### Utilities
 
-* [ApiException](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/api-exception.md)
-* [ApiResponse](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/api-response.md)
-* [ApiHelper](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.1/doc/api-helper.md)
+* [ApiException](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/api-exception.md)
+* [ApiResponse](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/api-response.md)
+* [ApiHelper](https://www.github.com/sdks-io/ps-apimatic-dotnet-sdk/tree/0.0.2/doc/api-helper.md)
 

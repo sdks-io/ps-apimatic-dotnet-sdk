@@ -25,7 +25,7 @@ namespace PaysecureApiDocumentationLive.Standard.Apis
 
         /// <summary>
         /// <![CDATA[
-        /// ### **Payin API**.
+        /// ### **Payin APIs**.
         /// <img src="https://content.pstmn.io/e448df41-3cb5-4b2a-9dc5-f961d9048bff/dW5uYW1lZC0yLnBuZw==" alt="" height="301" width="800">.
         /// **Integration Steps:** To integrate Virtual Account payments with Paysecure, follow these steps:.
         /// 1. **Enable Virtual Account in Paysecure**: Sign up with Paysecure and ensure the Virtual Account payment method is enabled for your merchant account. Get your API keys for authentication (test and live).
@@ -43,7 +43,7 @@ namespace PaysecureApiDocumentationLive.Standard.Apis
 
         /// <summary>
         /// <![CDATA[
-        /// ### **Payin API**.
+        /// ### **Payin APIs**.
         /// <img src="https://content.pstmn.io/e448df41-3cb5-4b2a-9dc5-f961d9048bff/dW5uYW1lZC0yLnBuZw==" alt="" height="301" width="800">.
         /// **Integration Steps:** To integrate Virtual Account payments with Paysecure, follow these steps:.
         /// 1. **Enable Virtual Account in Paysecure**: Sign up with Paysecure and ensure the Virtual Account payment method is enabled for your merchant account. Get your API keys for authentication (test and live).

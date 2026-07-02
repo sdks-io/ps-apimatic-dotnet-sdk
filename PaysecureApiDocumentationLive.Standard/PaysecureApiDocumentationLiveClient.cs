@@ -40,11 +40,11 @@ namespace PaysecureApiDocumentationLive.Standard
 
         private readonly GlobalConfiguration globalConfiguration;
         private SdkLoggingConfiguration sdkLoggingConfiguration;
-        private const string userAgent = "DotNet-SDK/0.0.1 (OS: {os-info}, Engine: {engine}/{engine-version})";
+        private const string userAgent = "DotNet-SDK/0.0.2 (OS: {os-info}, Engine: {engine}/{engine-version})";
         private readonly HttpCallback httpCallback;
         private readonly Lazy<ApIsApi> apIs;
-        private readonly Lazy<PayInApi> payInApi;
-        private readonly Lazy<PayOutApi> payOutApi;
+        private readonly Lazy<PayinApIsApi> payinApIs;
+        private readonly Lazy<PayoutApIsApi> payoutApIs;
         private readonly Lazy<GetBalanceApi> getBalanceApi;
         private readonly Lazy<RefundApi> refundApi;
         private readonly Lazy<PayoutApi> payout;
@@ -86,10 +86,10 @@ namespace PaysecureApiDocumentationLive.Standard
 
             this.apIs = new Lazy<ApIsApi>(
                 () => new ApIsApi(globalConfiguration));
-            this.payInApi = new Lazy<PayInApi>(
-                () => new PayInApi(globalConfiguration));
-            this.payOutApi = new Lazy<PayOutApi>(
-                () => new PayOutApi(globalConfiguration));
+            this.payinApIs = new Lazy<PayinApIsApi>(
+                () => new PayinApIsApi(globalConfiguration));
+            this.payoutApIs = new Lazy<PayoutApIsApi>(
+                () => new PayoutApIsApi(globalConfiguration));
             this.getBalanceApi = new Lazy<GetBalanceApi>(
                 () => new GetBalanceApi(globalConfiguration));
             this.refundApi = new Lazy<RefundApi>(
@@ -124,14 +124,14 @@ namespace PaysecureApiDocumentationLive.Standard
         public ApIsApi ApIsApi => this.apIs.Value;
 
         /// <summary>
-        /// Gets PayInApi.
+        /// Gets PayinApIsApi.
         /// </summary>
-        public PayInApi PayInApi => this.payInApi.Value;
+        public PayinApIsApi PayinApIsApi => this.payinApIs.Value;
 
         /// <summary>
-        /// Gets PayOutApi.
+        /// Gets PayoutApIsApi.
         /// </summary>
-        public PayOutApi PayOutApi => this.payOutApi.Value;
+        public PayoutApIsApi PayoutApIsApi => this.payoutApIs.Value;
 
         /// <summary>
         /// Gets GetBalanceApi.

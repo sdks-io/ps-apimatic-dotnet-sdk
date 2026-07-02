@@ -1,35 +1,35 @@
-# Pay in API
+# Payin AP Is
 
 ```csharp
-PayInApi payInApi = client.PayInApi;
+PayinApIsApi payinApIsApi = client.PayinApIsApi;
 ```
 
 ## Class Name
 
-`PayInApi`
+`PayinApIsApi`
 
 ## Methods
 
-* [Purchases](../../doc/controllers/pay-in-api.md#purchases)
-* [Get Status](../../doc/controllers/pay-in-api.md#get-status)
-* [Create Purchase](../../doc/controllers/pay-in-api.md#create-purchase)
-* [Get Status 1](../../doc/controllers/pay-in-api.md#get-status-1)
-* [Purchases 1](../../doc/controllers/pay-in-api.md#purchases-1)
-* [Purchases 2](../../doc/controllers/pay-in-api.md#purchases-2)
-* [Get Status 2](../../doc/controllers/pay-in-api.md#get-status-2)
-* [Purchases 3](../../doc/controllers/pay-in-api.md#purchases-3)
-* [Get Status 3](../../doc/controllers/pay-in-api.md#get-status-3)
-* [Purchases 4](../../doc/controllers/pay-in-api.md#purchases-4)
-* [Get Status 4](../../doc/controllers/pay-in-api.md#get-status-4)
-* [Payin API](../../doc/controllers/pay-in-api.md#payin-api)
-* [Purchases 5](../../doc/controllers/pay-in-api.md#purchases-5)
-* [Purchases 6](../../doc/controllers/pay-in-api.md#purchases-6)
-* [Get Status 5](../../doc/controllers/pay-in-api.md#get-status-5)
-* [Purchases 7](../../doc/controllers/pay-in-api.md#purchases-7)
-* [Purchases 9](../../doc/controllers/pay-in-api.md#purchases-9)
-* [Purchases 8](../../doc/controllers/pay-in-api.md#purchases-8)
-* [Create Purchase 1](../../doc/controllers/pay-in-api.md#create-purchase-1)
-* [Get Status 6](../../doc/controllers/pay-in-api.md#get-status-6)
+* [Purchases](../../doc/controllers/payin-ap-is.md#purchases)
+* [Get Status](../../doc/controllers/payin-ap-is.md#get-status)
+* [Create Purchase](../../doc/controllers/payin-ap-is.md#create-purchase)
+* [Get Status 1](../../doc/controllers/payin-ap-is.md#get-status-1)
+* [Purchases 1](../../doc/controllers/payin-ap-is.md#purchases-1)
+* [Purchases 2](../../doc/controllers/payin-ap-is.md#purchases-2)
+* [Get Status 2](../../doc/controllers/payin-ap-is.md#get-status-2)
+* [Purchases 3](../../doc/controllers/payin-ap-is.md#purchases-3)
+* [Get Status 3](../../doc/controllers/payin-ap-is.md#get-status-3)
+* [Purchases 4](../../doc/controllers/payin-ap-is.md#purchases-4)
+* [Get Status 4](../../doc/controllers/payin-ap-is.md#get-status-4)
+* [Payin AP Is](../../doc/controllers/payin-ap-is.md#payin-ap-is)
+* [Purchases 5](../../doc/controllers/payin-ap-is.md#purchases-5)
+* [Purchases 6](../../doc/controllers/payin-ap-is.md#purchases-6)
+* [Get Status 5](../../doc/controllers/payin-ap-is.md#get-status-5)
+* [Purchases 7](../../doc/controllers/payin-ap-is.md#purchases-7)
+* [Purchases 9](../../doc/controllers/payin-ap-is.md#purchases-9)
+* [Purchases 8](../../doc/controllers/payin-ap-is.md#purchases-8)
+* [Create Purchase 1](../../doc/controllers/payin-ap-is.md#create-purchase-1)
+* [Get Status 6](../../doc/controllers/payin-ap-is.md#get-status-6)
 
 
 # Purchases
@@ -172,7 +172,7 @@ PurchasesRequest body = new PurchasesRequest
 
 try
 {
-    ApiResponse<PurchaseSuccess> result = await payInApi.PurchasesAsync(body);
+    ApiResponse<PurchaseSuccess> result = await payinApIsApi.PurchasesAsync(body);
 }
 catch (ApiException e)
 {
@@ -405,7 +405,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string purchaseId = "purchaseId2";
 try
 {
-    ApiResponse<PurchasesSuccess1> result = await payInApi.GetStatusAsync(purchaseId);
+    ApiResponse<PurchasesSuccess1> result = await payinApIsApi.GetStatusAsync(purchaseId);
 }
 catch (ApiException e)
 {
@@ -712,7 +712,7 @@ CreatePurchaseRequest body = new CreatePurchaseRequest
 
 try
 {
-    ApiResponse<Success3> result = await payInApi.CreatePurchaseAsync(body);
+    ApiResponse<Success3> result = await payinApIsApi.CreatePurchaseAsync(body);
 }
 catch (ApiException e)
 {
@@ -929,7 +929,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string purchaseId = "purchaseId2";
 try
 {
-    ApiResponse<Success3> result = await payInApi.GetStatus1Async(purchaseId);
+    ApiResponse<Success3> result = await payinApIsApi.GetStatus1Async(purchaseId);
 }
 catch (ApiException e)
 {
@@ -1224,7 +1224,7 @@ PurchasesRequest body = new PurchasesRequest
 
 try
 {
-    ApiResponse<PurchaseSuccess1> result = await payInApi.Purchases1Async(body);
+    ApiResponse<PurchaseSuccess1> result = await payinApIsApi.Purchases1Async(body);
 }
 catch (ApiException e)
 {
@@ -1511,7 +1511,7 @@ PurchasesRequest2 body = new PurchasesRequest2
 
 try
 {
-    ApiResponse<PurchaseSuccess2> result = await payInApi.Purchases2Async(body);
+    ApiResponse<PurchaseSuccess2> result = await payinApIsApi.Purchases2Async(body);
 }
 catch (ApiException e)
 {
@@ -1680,7 +1680,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string purchaseId = "purchaseId2";
 try
 {
-    ApiResponse<Success7> result = await payInApi.GetStatus2Async(purchaseId);
+    ApiResponse<Success7> result = await payinApIsApi.GetStatus2Async(purchaseId);
 }
 catch (ApiException e)
 {
@@ -1897,7 +1897,7 @@ PurchasesRequest3 body = new PurchasesRequest3
 
 try
 {
-    ApiResponse<PurchaseSuccess3> result = await payInApi.Purchases3Async(body);
+    ApiResponse<PurchaseSuccess3> result = await payinApIsApi.Purchases3Async(body);
 }
 catch (ApiException e)
 {
@@ -2117,7 +2117,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string purchaseId = "purchaseId2";
 try
 {
-    ApiResponse<PurchasesSuccess2> result = await payInApi.GetStatus3Async(purchaseId);
+    ApiResponse<PurchasesSuccess2> result = await payinApIsApi.GetStatus3Async(purchaseId);
 }
 catch (ApiException e)
 {
@@ -2411,7 +2411,7 @@ PurchasesRequest4 body = new PurchasesRequest4
 
 try
 {
-    ApiResponse<string> result = await payInApi.Purchases4Async(body);
+    ApiResponse<string> result = await payinApIsApi.Purchases4Async(body);
 }
 catch (ApiException e)
 {
@@ -2492,7 +2492,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string purchaseId = "purchaseId2";
 try
 {
-    ApiResponse<Success10> result = await payInApi.GetStatus4Async(purchaseId);
+    ApiResponse<Success10> result = await payinApIsApi.GetStatus4Async(purchaseId);
 }
 catch (ApiException e)
 {
@@ -2644,7 +2644,7 @@ catch (ApiException e)
 ```
 
 
-# Payin API
+# Payin AP Is
 
 ### 1\. Request Payload Structure
 
@@ -2707,15 +2707,15 @@ Once you parse `payInDetails` from the response:
 :information_source: **Note** This endpoint does not require authentication.
 
 ```csharp
-PayinApiAsync(
-    Models.PayinApiRequest body)
+PayinApIsAsync(
+    Models.PayinApIsRequest body)
 ```
 
 ## Parameters
 
 | Parameter | Type | Tags | Description |
 |  --- | --- | --- | --- |
-| `body` | [`PayinApiRequest`](../../doc/models/payin-api-request.md) | Body, Required | - |
+| `body` | [`PayinApIsRequest`](../../doc/models/payin-ap-is-request.md) | Body, Required | - |
 
 ## Response Type
 
@@ -2726,7 +2726,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ## Example Usage
 
 ```csharp
-PayinApiRequest body = new PayinApiRequest
+PayinApIsRequest body = new PayinApIsRequest
 {
     Client = new Client8
     {
@@ -2762,7 +2762,7 @@ PayinApiRequest body = new PayinApiRequest
 
 try
 {
-    ApiResponse<Success11> result = await payInApi.PayinApiAsync(body);
+    ApiResponse<Success11> result = await payinApIsApi.PayinApIsAsync(body);
 }
 catch (ApiException e)
 {
@@ -3059,7 +3059,7 @@ PurchasesRequest5 body = new PurchasesRequest5
 
 try
 {
-    ApiResponse<Success13> result = await payInApi.Purchases5Async(body);
+    ApiResponse<Success13> result = await payinApIsApi.Purchases5Async(body);
 }
 catch (ApiException e)
 {
@@ -3326,7 +3326,7 @@ PurchasesRequest8 body = new PurchasesRequest8
 
 try
 {
-    ApiResponse<PurchaseSuccess> result = await payInApi.Purchases6Async(body);
+    ApiResponse<PurchaseSuccess> result = await payinApIsApi.Purchases6Async(body);
 }
 catch (ApiException e)
 {
@@ -3559,7 +3559,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string purchaseId = "purchaseId2";
 try
 {
-    ApiResponse<PurchasesSuccess1> result = await payInApi.GetStatus5Async(purchaseId);
+    ApiResponse<PurchasesSuccess1> result = await payinApIsApi.GetStatus5Async(purchaseId);
 }
 catch (ApiException e)
 {
@@ -3731,7 +3731,7 @@ catch (ApiException e)
 
 The API endpoint [/v1/purchases](https://api.paysecure.net/api/v1/purchases) is a POST request used to create a new purchase. The request body should contain the client information including email, address, and phone, the purchase details such as currency and products, the payment method, and various callback and redirect URLs.
 
-**Final Steps for Payin API Integration**
+**Final Steps for Payin APIs Integration**
 
 1. **Set Up Authentication & Headers**
    
@@ -3779,7 +3779,7 @@ The API endpoint [/v1/purchases](https://api.paysecure.net/api/v1/purchases) is 
        
        - failure_redirect (HTTPS URL after failure)
 
-3. **Invoke the Payin API**
+3. **Invoke the Payin APIs**
    
    - Send the JSON payload to [https://api.paysecure.net/v1/purchases](https://api.paysecure.net/v1/purchases)
    
@@ -3892,7 +3892,7 @@ PurchasesRequest9 body = new PurchasesRequest9
 
 try
 {
-    ApiResponse<Success16> result = await payInApi.Purchases7Async(body);
+    ApiResponse<Success16> result = await payinApIsApi.Purchases7Async(body);
 }
 catch (ApiException e)
 {
@@ -4127,7 +4127,7 @@ PurchasesRequest3 body = new PurchasesRequest3
 
 try
 {
-    ApiResponse<Success17> result = await payInApi.Purchases9Async(body);
+    ApiResponse<Success17> result = await payinApIsApi.Purchases9Async(body);
 }
 catch (ApiException e)
 {
@@ -4342,7 +4342,7 @@ PurchasesRequest11 body = new PurchasesRequest11
 
 try
 {
-    ApiResponse<Purchases1> result = await payInApi.Purchases8Async(body);
+    ApiResponse<Purchases1> result = await payinApIsApi.Purchases8Async(body);
 }
 catch (ApiException e)
 {
@@ -4669,7 +4669,7 @@ CreatePurchaseRequest2 body = new CreatePurchaseRequest2
 
 try
 {
-    ApiResponse<string> result = await payInApi.CreatePurchase1Async(body);
+    ApiResponse<string> result = await payinApIsApi.CreatePurchase1Async(body);
 }
 catch (ApiException e)
 {
@@ -4750,7 +4750,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string purchaseId = "purchaseId2";
 try
 {
-    ApiResponse<Success22> result = await payInApi.GetStatus6Async(purchaseId);
+    ApiResponse<Success22> result = await payinApIsApi.GetStatus6Async(purchaseId);
 }
 catch (ApiException e)
 {

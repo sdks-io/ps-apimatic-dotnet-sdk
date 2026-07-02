@@ -69,8 +69,8 @@ The gateway for the SDK. This class acts as a factory for the Apis and also hold
 | Name | Description |
 |  --- | --- |
 | ApIsApi | Gets ApIsApi. |
-| PayInApi | Gets PayInApi. |
-| PayOutApi | Gets PayOutApi. |
+| PayinApIsApi | Gets PayinApIsApi. |
+| PayoutApIsApi | Gets PayoutApIsApi. |
 | GetBalanceApi | Gets GetBalanceApi. |
 | RefundApi | Gets RefundApi. |
 | PayoutApi | Gets PayoutApi. |

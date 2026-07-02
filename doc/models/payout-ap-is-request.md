@@ -1,20 +1,22 @@
 
-# Payin Api Request
+# Payout Ap Is Request
 
 *This model accepts additional fields of type object.*
 
 ## Structure
 
-`PayinApiRequest`
+`PayoutApIsRequest`
 
 ## Fields
 
 | Name | Type | Tags | Description |
 |  --- | --- | --- | --- |
-| `Client` | [`Client8`](../../doc/models/client-8.md) | Required | - |
-| `Purchase` | [`Purchase`](../../doc/models/purchase.md) | Required | - |
-| `PaymentMethod` | `string` | Required | - |
+| `Client` | [`Client45`](../../doc/models/client-45.md) | Required | - |
+| `Purpose` | `string` | Required | - |
+| `Currency` | `string` | Required | - |
+| `PayoutMethod` | `string` | Required | - |
 | `BrandId` | `string` | Required | - |
+| `Amount` | `int` | Required | - |
 | `SuccessRedirect` | `string` | Required | - |
 | `PendingRedirect` | `string` | Required | - |
 | `FailureRedirect` | `string` | Required | - |
@@ -27,38 +29,24 @@
 ```csharp
 using PaysecureApiDocumentationLive.Standard.Models;
 using PaysecureApiDocumentationLive.Standard.Utilities;
-using System.Collections.Generic;
 
-PayinApiRequest payinApiRequest = new PayinApiRequest
+PayoutApIsRequest payoutApIsRequest = new PayoutApIsRequest
 {
-    Client = new Client8
+    Client = new Client45
     {
         Email = "ashishm.21190@gmail.com",
-        StreetAddress = "test test",
-        City = "123",
-        FullName = "Test test",
-        ZipCode = "234567",
         Country = "MX",
-        StateCode = "ca",
-        Phone = "9999999999",
+        Phone = "+14377717874",
+        FullName = "MARCO ANTONIO FERNANDEZ RAMIREZ",
+        StateCode = "test",
+        SpeiClabe = "012180027944986158",
         ["exampleAdditionalProperty"] = ApiHelper.JsonDeserialize<object>("{\"key1\":\"val1\",\"key2\":\"val2\"}"),
     },
-    Purchase = new Purchase
-    {
-        Currency = "MXN",
-        Products = new List<Product>
-        {
-            new Product
-            {
-                Name = "dk",
-                Price = "100",
-                ["exampleAdditionalProperty"] = ApiHelper.JsonDeserialize<object>("{\"key1\":\"val1\",\"key2\":\"val2\"}"),
-            },
-        },
-        ["exampleAdditionalProperty"] = ApiHelper.JsonDeserialize<object>("{\"key1\":\"val1\",\"key2\":\"val2\"}"),
-    },
-    PaymentMethod = "SPEI",
+    Purpose = "payout",
+    Currency = "MXN",
+    PayoutMethod = "PAYOUT-SPEI",
     BrandId = "{{merchant_brand_id}}",
+    Amount = 20,
     SuccessRedirect = "https://your.success.redirect.com",
     PendingRedirect = "https://your.pending.redirect.com",
     FailureRedirect = "https://your.failure.redirect.com",

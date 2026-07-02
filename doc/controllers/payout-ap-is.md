@@ -1,30 +1,30 @@
-# Pay Out API
+# Payout AP Is
 
 ```csharp
-PayOutApi payOutApi = client.PayOutApi;
+PayoutApIsApi payoutApIsApi = client.PayoutApIsApi;
 ```
 
 ## Class Name
 
-`PayOutApi`
+`PayoutApIsApi`
 
 ## Methods
 
-* [Create Pay Out](../../doc/controllers/pay-out-api.md#create-pay-out)
-* [Get Status](../../doc/controllers/pay-out-api.md#get-status)
-* [Create Pay Out 1](../../doc/controllers/pay-out-api.md#create-pay-out-1)
-* [Get Status 1](../../doc/controllers/pay-out-api.md#get-status-1)
-* [Create Payout 2](../../doc/controllers/pay-out-api.md#create-payout-2)
-* [Create Pay Out 3](../../doc/controllers/pay-out-api.md#create-pay-out-3)
-* [Get Status 2](../../doc/controllers/pay-out-api.md#get-status-2)
-* [Create Pay Out 11](../../doc/controllers/pay-out-api.md#create-pay-out-11)
-* [Get Status 3](../../doc/controllers/pay-out-api.md#get-status-3)
-* [Payout API](../../doc/controllers/pay-out-api.md#payout-api)
-* [Payout](../../doc/controllers/pay-out-api.md#payout)
-* [Payout API 1](../../doc/controllers/pay-out-api.md#payout-api-1)
-* [New Request](../../doc/controllers/pay-out-api.md#new-request)
-* [Create Pay Out 21](../../doc/controllers/pay-out-api.md#create-pay-out-21)
-* [Get Status 4](../../doc/controllers/pay-out-api.md#get-status-4)
+* [Create Pay Out](../../doc/controllers/payout-ap-is.md#create-pay-out)
+* [Get Status](../../doc/controllers/payout-ap-is.md#get-status)
+* [Create Pay Out 1](../../doc/controllers/payout-ap-is.md#create-pay-out-1)
+* [Get Status 1](../../doc/controllers/payout-ap-is.md#get-status-1)
+* [Create Payout 2](../../doc/controllers/payout-ap-is.md#create-payout-2)
+* [Create Pay Out 3](../../doc/controllers/payout-ap-is.md#create-pay-out-3)
+* [Get Status 2](../../doc/controllers/payout-ap-is.md#get-status-2)
+* [Create Pay Out 11](../../doc/controllers/payout-ap-is.md#create-pay-out-11)
+* [Get Status 3](../../doc/controllers/payout-ap-is.md#get-status-3)
+* [Payout AP Is](../../doc/controllers/payout-ap-is.md#payout-ap-is)
+* [Payout](../../doc/controllers/payout-ap-is.md#payout)
+* [Payout API S1](../../doc/controllers/payout-ap-is.md#payout-api-s1)
+* [New Request](../../doc/controllers/payout-ap-is.md#new-request)
+* [Create Pay Out 21](../../doc/controllers/payout-ap-is.md#create-pay-out-21)
+* [Get Status 4](../../doc/controllers/payout-ap-is.md#get-status-4)
 
 
 # Create Pay Out
@@ -100,7 +100,7 @@ CreatePayOutRequest body = new CreatePayOutRequest
 
 try
 {
-    ApiResponse<CreatePayoutSuccess> result = await payOutApi.CreatePayOutAsync(
+    ApiResponse<CreatePayoutSuccess> result = await payoutApIsApi.CreatePayOutAsync(
         brandId,
         body
     );
@@ -320,7 +320,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string payoutId = "payoutId4";
 try
 {
-    ApiResponse<GetSuccessStatus> result = await payOutApi.GetStatusAsync(payoutId);
+    ApiResponse<GetSuccessStatus> result = await payoutApIsApi.GetStatusAsync(payoutId);
 }
 catch (ApiException e)
 {
@@ -451,7 +451,7 @@ CreatePayOutRequest1 body = new CreatePayOutRequest1
 
 try
 {
-    ApiResponse<Success5> result = await payOutApi.CreatePayOut1Async(
+    ApiResponse<Success5> result = await payoutApIsApi.CreatePayOut1Async(
         brandId,
         body
     );
@@ -552,7 +552,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string payoutId = "payoutId4";
 try
 {
-    ApiResponse<GetSuccessStatus1> result = await payOutApi.GetStatus1Async(payoutId);
+    ApiResponse<GetSuccessStatus1> result = await payoutApIsApi.GetStatus1Async(payoutId);
 }
 catch (ApiException e)
 {
@@ -681,7 +681,7 @@ CreatePayOutRequest1 body = new CreatePayOutRequest1
 
 try
 {
-    ApiResponse<CreatePayoutSuccess1> result = await payOutApi.CreatePayout2Async(
+    ApiResponse<CreatePayoutSuccess1> result = await payoutApIsApi.CreatePayout2Async(
         brandId,
         body
     );
@@ -823,7 +823,7 @@ CreatePayOutRequest3 body = new CreatePayOutRequest3
 
 try
 {
-    ApiResponse<Success8> result = await payOutApi.CreatePayOut3Async(body);
+    ApiResponse<Success8> result = await payoutApIsApi.CreatePayOut3Async(body);
 }
 catch (ApiException e)
 {
@@ -925,7 +925,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string payoutId = "payoutId4";
 try
 {
-    ApiResponse<Success8> result = await payOutApi.GetStatus2Async(payoutId);
+    ApiResponse<Success8> result = await payoutApIsApi.GetStatus2Async(payoutId);
 }
 catch (ApiException e)
 {
@@ -1046,7 +1046,7 @@ CreatePayOutRequest4 body = new CreatePayOutRequest4
 
 try
 {
-    ApiResponse<CreatePayoutSuccess2> result = await payOutApi.CreatePayOut11Async(body);
+    ApiResponse<CreatePayoutSuccess2> result = await payoutApIsApi.CreatePayOut11Async(body);
 }
 catch (ApiException e)
 {
@@ -1143,7 +1143,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string payoutId = "payoutId4";
 try
 {
-    ApiResponse<GetSuccessStatus2> result = await payOutApi.GetStatus3Async(payoutId);
+    ApiResponse<GetSuccessStatus2> result = await payoutApIsApi.GetStatus3Async(payoutId);
 }
 catch (ApiException e)
 {
@@ -1207,9 +1207,9 @@ catch (ApiException e)
 ```
 
 
-# Payout API
+# Payout AP Is
 
-**Payout API Integration (SPEI)**
+**Payout APIs Integration (SPEI)**
 
 ---
 
@@ -1381,15 +1381,15 @@ jsonCopy{
 :information_source: **Note** This endpoint does not require authentication.
 
 ```csharp
-PayoutApiAsync(
-    Models.PayoutApiRequest body)
+PayoutApIsAsync(
+    Models.PayoutApIsRequest body)
 ```
 
 ## Parameters
 
 | Parameter | Type | Tags | Description |
 |  --- | --- | --- | --- |
-| `body` | [`PayoutApiRequest`](../../doc/models/payout-api-request.md) | Body, Required | - |
+| `body` | [`PayoutApIsRequest`](../../doc/models/payout-ap-is-request.md) | Body, Required | - |
 
 ## Response Type
 
@@ -1400,7 +1400,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ## Example Usage
 
 ```csharp
-PayoutApiRequest body = new PayoutApiRequest
+PayoutApIsRequest body = new PayoutApIsRequest
 {
     Client = new Client45
     {
@@ -1425,7 +1425,7 @@ PayoutApiRequest body = new PayoutApiRequest
 
 try
 {
-    ApiResponse<Success12> result = await payOutApi.PayoutApiAsync(body);
+    ApiResponse<Success12> result = await payoutApIsApi.PayoutApIsAsync(body);
 }
 catch (ApiException e)
 {
@@ -1557,7 +1557,7 @@ PayoutRequest2 body = new PayoutRequest2
 
 try
 {
-    ApiResponse<string> result = await payOutApi.PayoutAsync(body);
+    ApiResponse<string> result = await payoutApIsApi.PayoutAsync(body);
 }
 catch (ApiException e)
 {
@@ -1572,7 +1572,7 @@ catch (ApiException e)
 ```
 
 
-# Payout API 1
+# Payout API S1
 
 ### Create Payout
 
@@ -1611,15 +1611,15 @@ The response will contain the details of the initiated payout transaction.
 :information_source: **Note** This endpoint does not require authentication.
 
 ```csharp
-PayoutApi1Async(
-    Models.PayoutApiRequest1 body)
+PayoutApIs1Async(
+    Models.PayoutApIsRequest1 body)
 ```
 
 ## Parameters
 
 | Parameter | Type | Tags | Description |
 |  --- | --- | --- | --- |
-| `body` | [`PayoutApiRequest1`](../../doc/models/payout-api-request-1.md) | Body, Required | - |
+| `body` | [`PayoutApIsRequest1`](../../doc/models/payout-ap-is-request-1.md) | Body, Required | - |
 
 ## Response Type
 
@@ -1630,7 +1630,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 ## Example Usage
 
 ```csharp
-PayoutApiRequest1 body = new PayoutApiRequest1
+PayoutApIsRequest1 body = new PayoutApIsRequest1
 {
     Client = new Client67
     {
@@ -1650,7 +1650,7 @@ PayoutApiRequest1 body = new PayoutApiRequest1
 
 try
 {
-    ApiResponse<NewRequest> result = await payOutApi.PayoutApi1Async(body);
+    ApiResponse<NewRequest> result = await payoutApIsApi.PayoutApIs1Async(body);
 }
 catch (ApiException e)
 {
@@ -1800,7 +1800,7 @@ NewRequestRequest body = new NewRequestRequest
 
 try
 {
-    ApiResponse<Success18> result = await payOutApi.NewRequestAsync(body);
+    ApiResponse<Success18> result = await payoutApIsApi.NewRequestAsync(body);
 }
 catch (ApiException e)
 {
@@ -1947,7 +1947,7 @@ CreatePayOutRequest6 body = new CreatePayOutRequest6
 
 try
 {
-    ApiResponse<Success23> result = await payOutApi.CreatePayOut21Async(body);
+    ApiResponse<Success23> result = await payoutApIsApi.CreatePayOut21Async(body);
 }
 catch (ApiException e)
 {
@@ -2063,7 +2063,7 @@ This method returns an [`ApiResponse`](../../doc/api-response.md) instance. The 
 string payoutId = "payoutId4";
 try
 {
-    ApiResponse<GetStatus> result = await payOutApi.GetStatus4Async(payoutId);
+    ApiResponse<GetStatus> result = await payoutApIsApi.GetStatus4Async(payoutId);
 }
 catch (ApiException e)
 {

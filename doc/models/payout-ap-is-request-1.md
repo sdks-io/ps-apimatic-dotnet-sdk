@@ -1,11 +1,11 @@
 
-# Payout Api Request 1
+# Payout Ap Is Request 1
 
 *This model accepts additional fields of type object.*
 
 ## Structure
 
-`PayoutApiRequest1`
+`PayoutApIsRequest1`
 
 ## Fields
 
@@ -26,7 +26,7 @@
 using PaysecureApiDocumentationLive.Standard.Models;
 using PaysecureApiDocumentationLive.Standard.Utilities;
 
-PayoutApiRequest1 payoutApiRequest1 = new PayoutApiRequest1
+PayoutApIsRequest1 payoutApIsRequest1 = new PayoutApIsRequest1
 {
     Client = new Client67
     {
